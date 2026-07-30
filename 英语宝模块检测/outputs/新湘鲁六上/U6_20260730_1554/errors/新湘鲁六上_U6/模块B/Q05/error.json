@@ -1,0 +1,37 @@
+{
+  "qid": "新湘鲁六上-模块B-U6-Q05",
+  "checks": [
+    {
+      "dimension": "内容",
+      "passed": false,
+      "reason": "[不通过] | 选项A文本缺失，应为'He is reading a book'",
+      "suggestion": "请检查并修正「内容」维度：[不通过] | 选项A文本缺失，应为'He is reading a book'",
+      "severity": "high",
+      "error_region": {
+        "x": 40,
+        "y": 60,
+        "w": 420,
+        "h": 90
+      }
+    },
+    {
+      "dimension": "图片",
+      "passed": false,
+      "reason": "[不通过] | 题目配图与听力内容无关，应为操场活动图",
+      "suggestion": "请检查并修正「图片」维度：[不通过] | 题目配图与听力内容无关，应为操场活动图",
+      "severity": "high",
+      "error_region": {
+        "x": 40,
+        "y": 180,
+        "w": 420,
+        "h": 90
+      }
+    }
+  ],
+  "script_context": {
+    "stem": "请选出与图片内容相符的句子。",
+    "recording": "They are playing basketball on the playground.",
+    "answer": "C",
+    "options": []
+  }
+}

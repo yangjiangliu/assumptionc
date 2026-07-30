@@ -1,0 +1,24 @@
+{
+  "qid": "新湘鲁六上-模块A-U6-Q03",
+  "checks": [
+    {
+      "dimension": "内容",
+      "passed": false,
+      "reason": "[不通过] | 选项B显示为'care'，但脚本要求是'careful'",
+      "suggestion": "请检查并修正「内容」维度：[不通过] | 选项B显示为'care'，但脚本要求是'careful'",
+      "severity": "high",
+      "error_region": {
+        "x": 40,
+        "y": 60,
+        "w": 420,
+        "h": 90
+      }
+    }
+  ],
+  "script_context": {
+    "stem": "请选出你听到的单词。",
+    "recording": "Be careful when you cross the road.",
+    "answer": "B",
+    "options": []
+  }
+}
